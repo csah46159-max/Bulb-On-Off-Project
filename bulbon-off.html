@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulb ON/OFF Project</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+    $("#on").click(function(){
+
+        setTimeout(function(){
+
+            $("#bulbOff").fadeOut(500,function(){
+
+                $("#bulbOn").fadeIn(500);
+
+            });
+
+        },1000);
+
+    });
+
+    $("#off").click(function(){
+
+        setTimeout(function(){
+
+            $("#bulbOn").fadeOut(500,function(){
+
+                $("#bulbOff").fadeIn(500);
+
+            });
+
+        },1000);
+
+    });
+
+});
+</script>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial,sans-serif;
+    background:#f2f2f2;
+    margin-top:50px;
+}
+
+img{
+    width:220px;
+}
+
+#bulbOn{
+    display:none;
+}
+
+button{
+    padding:12px 25px;
+    margin:15px;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Bulb ON / OFF Project</h1>
+
+<img id="bulbOff" src="c:\Users\ABCDEFG\Desktop\bulboff.gif" alt="Bulb OFF">
+
+<img id="bulbOn" src="c:\Users\ABCDEFG\Desktop\bulbon.gif" alt="Bulb ON">
+
+<br><br>
+
+<button id="on">Bulb ON</button>
+<button id="off">Bulb OFF</button>
+
+</body>
+</html>
