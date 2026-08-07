@@ -20,7 +20,7 @@ The project allows the user to switch between a **Bulb ON** image and a **Bulb O
 
 ## 📂 Project Files
 
-- `bulbon-off.html` - Main HTML file
+- `index.html` - Main HTML file
 - `bulbon.gif` - Bulb ON image
 - `bulboff.gif` - Bulb OFF image
 - `README.md` - Project documentation
