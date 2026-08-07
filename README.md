@@ -1,31 +1,31 @@
-# 💡 Bulb ON/OFF Project
+#  Bulb ON/OFF Project
 
 This is a simple interactive Bulb ON/OFF project created using **HTML, CSS, and jQuery**.
 
 The project allows the user to switch between a **Bulb ON** image and a **Bulb OFF** image using buttons. It also includes a 1-second delay and fade animation when switching between the two states.
 
-## 🚀 Features
+##  Features
 
-- 💡 Turn the bulb ON
-- 🌙 Turn the bulb OFF
-- ⏱️ 1-second timer/delay
-- ✨ Fade-out and fade-in animation
-- 🖥️ Simple and clean user interface
+-  Turn the bulb ON
+-  Turn the bulb OFF
+-  1-second timer/delay
+-  Fade-out and fade-in animation
+-  Simple and clean user interface
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
 - jQuery 3.6.0
 
-## 📂 Project Files
+##  Project Files
 
 - `index.html` - Main HTML file
 - `bulbon.gif` - Bulb ON image
 - `bulboff.gif` - Bulb OFF image
 - `README.md` - Project documentation
 
-## ⚙️ How It Works
+##  How It Works
 
 When the **Bulb ON** button is clicked:
 
@@ -39,7 +39,7 @@ When the **Bulb OFF** button is clicked:
 2. The program waits for 1 second.
 3. The OFF bulb fades in.
 
-## 🎯 Purpose
+##  Purpose
 
 I created this project to practice:
 
@@ -50,6 +50,6 @@ I created this project to practice:
 - HTML and CSS basics
 - Working with images using jQuery
 
-## 👩‍💻 Author
+##  Author
 
 **Laxmi Sah**
